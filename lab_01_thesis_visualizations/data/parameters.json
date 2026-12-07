@@ -1,0 +1,15 @@
+{
+  "data_date": "2026-09-02",
+  "years": 5,
+  "days_per_year": 365,
+  "day_hours": 16,
+  "night_hours": 8,
+  "day_tariff_rub_kwh": 7.08,
+  "night_tariff_rub_kwh": 4.26,
+  "uplink_speed_cap_gbps": 25,
+  "uplink_total_cap_gbps": 100,
+  "mac_cap": 32768,
+  "warranty_cap_years": 3,
+  "functional_weights": [0.5, 0.3, 0.2],
+  "readiness_weights": [0.45, 0.2, 0.2, 0.15]
+}

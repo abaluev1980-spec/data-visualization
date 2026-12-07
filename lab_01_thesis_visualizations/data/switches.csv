@@ -1,0 +1,10 @@
+id,model,price_rub,power_w,uplink_max_gbps,uplink_total_gbps,mac_addresses,l3_score,power_score,software_score,support_score,warranty_years
+aquarius,Aquarius AQ-N3000-48T4Y2Q,477661,120,40,180,98304,1,1,1,1,1
+cit,CIT S2158-48T4D-N-AC-FR,654834,60,25,100,32768,1,1,1,1,1
+mes2300,Eltex MES2300B-48,258000,40,10,40,16384,1,0.6,1,1,1
+mes2448,Eltex MES2448B,245000,48,10,40,32768,1,0.6,1,1,1
+nts,НПО «Телеком» NTS-25480,211500,45,10,40,32768,1,0.3,1,1,1
+qtech,QTECH QSW-4530-54TX,348741,55,10,60,32768,1,1,1,1,1
+snr,SNR-S5311G-48TX-2AC-R,231320,100,10,60,32768,1,1,1,1,1
+mes2348,Eltex MES2348B,218843,45,10,40,16384,1,0.6,1,1,1
+b4com,B4COM CS2148-4Q,680423,120,40,180,98304,1,1,1,1,1

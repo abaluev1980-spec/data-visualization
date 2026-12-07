@@ -1,0 +1,4 @@
+group,count,access_ports
+Cisco WS-C2960-24TC-S,37,24 × 100 Мбит/с
+Cisco WS-C2960-48TT-S,26,48 × 100 Мбит/с
+Cisco WS-C2960S/X и другие,8,Гигабитные или смешанные
