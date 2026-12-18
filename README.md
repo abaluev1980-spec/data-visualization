@@ -5,10 +5,11 @@
 
 | Работа | Что сделано | Состояние |
 |---|---|---|
-| [№1](lab_01_thesis_visualizations/readme.md) | 8 графиков по курсовой о выборе коммутатора | Готова |
-| [№2](lab_02_habr_visualizations/readme.md) | 15 типов графиков из статьи Habr по двум таблицам | Готова |
-| [№3](lab_03_qt_visualizations/readme.md) | Окно PySide6 для просмотра 15 графиков | Готова |
-| [№4](lab_04_animated_visualization/readme.md) | Анимация цен четырех товаров, GIF и PNG | Готова |
+| [№1](lab_01_thesis_visualizations/readme.md) | 8 графиков по курсовой о выборе коммутатора
+| [№2](lab_02_habr_visualizations/readme.md) | 15 типов графиков из статьи Habr по двум таблицам
+| [№3](lab_03_qt_visualizations/readme.md) | Окно PySide6 для просмотра 15 графиков
+| [№4](lab_04_animated_visualization/readme.md) | Анимация цен четырех товаров, GIF и PNG
+| [№5](lab_05_crane_indicator/README.md) | Индикатор автокрана 
 
 ## Как запустить
 
