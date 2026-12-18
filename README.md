@@ -9,7 +9,7 @@
 | [№2](lab_02_habr_visualizations/readme.md) | 15 типов графиков из статьи Habr по двум таблицам
 | [№3](lab_03_qt_visualizations/readme.md) | Окно PySide6 для просмотра 15 графиков
 | [№4](lab_04_animated_visualization/readme.md) | Анимация цен четырех товаров, GIF и PNG
-| [№5](lab_05_crane_indicator/README.md) | Индикатор автокрана 
+| [№5](lab_05_crane_indicator/readme.md) | Индикатор автокрана 
 
 ## Как запустить
 
